@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Datasets (too large for the repo)
+Twitter_Data.csv
+Reddit_Data.csv
+*.csv
+
+# Trained model artifacts
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+.vscode/
